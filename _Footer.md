@@ -1,1 +1,1 @@
-PyFEM: A 
+![PyFEM](https://github.com/jjcremmers/PyFEM/tree/master/doc/img/pyfem_logo_offical256.PNG) PyFEM: A Python Finite Elemet Code
