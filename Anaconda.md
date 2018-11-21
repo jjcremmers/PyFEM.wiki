@@ -1,0 +1,1 @@
+These are the installation notes for Anaconda
