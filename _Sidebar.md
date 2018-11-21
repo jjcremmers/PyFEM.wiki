@@ -3,4 +3,4 @@
   * [Windows](Windows)
     * [Plain](WindowsPlain)
     * [Anaconda](Anaconda)
-  * Linux
+  * [Linux](Linux)
