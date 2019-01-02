@@ -9,4 +9,4 @@ An isotropic, linear elastic constitutive relation.
 | **Optional parameters:**| |
 | None | |
 | **Examples:**| |
-ch02 | [PatchTest8-3D.pro](https://github.com/jjcremmers/PyFEM/blob/master/examples/ch02/PatchTest8-3D.pro) |
+ch02 | [PatchTest8_3D.pro](https://github.com/jjcremmers/PyFEM/blob/master/examples/ch02/PatchTest8_3D.pro) |
