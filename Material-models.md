@@ -7,7 +7,7 @@ A plane strain, linear elastic constitutive relation as presented on page 109-11
 
 | PlaneStrain |  |
 |----|-----|
-| Source: | [pyfem/materials/PlaneStrain.py](https://github.com/jjcremmers/PyFEM/pyfem/materials/PlaneStrain.py) |
+| Source: | [pyfem/materials/PlaneStrain.py](https://github.com/jjcremmers/PyFEM/blob/master/pyfem/materials/PlaneStrain.py) |
 | **Mandatory parameters:** | |
 | E | Young's modulus |
 | nu |  Poisson's ratio |
