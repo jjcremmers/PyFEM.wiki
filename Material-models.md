@@ -1,41 +1,7 @@
 In this section, the input parameters for the different material models that are available in
 PyFEM are given.
 
-## Plane strain linear elastic model
 
-A plane strain, linear elastic constitutive relation as presented on page 109-110 of the book.\\
-
-| PlaneStrain |  |
-|----|-----|
-| Source: | [pyfem/materials/PlaneStrain.py](https://github.com/jjcremmers/PyFEM/blob/master/pyfem/materials/PlaneStrain.py) |
-| **Mandatory parameters:** | |
-| E | Young's modulus |
-| nu |  Poisson's ratio |
-| **Optional parameters:**| |
-| None | |
-| **Examples:**| |
-ch02 | [PatchTest4.pro](https://github.com/jjcremmers/PyFEM/blob/master/examples/ch02/PatchTest4.pro) |
-ch02 | [PatchTest8.pro](https://github.com/jjcremmers/PyFEM/blob/master/examples/ch02/PatchTest8.pro) |
-ch05 | [StressWave20x20.pro](https://github.com/jjcremmers/PyFEM/blob/master/examples/ch05/StressWave20x20.pro) |
-ch13 | [TractionOscillation.pro](https://github.com/jjcremmers/PyFEM/blob/master/examples/ch13/TractionOscillation.pro) |
-ch13 | [PeelTest60.pro](https://github.com/jjcremmers/PyFEM/blob/master/examples/ch13/PeelTest6-.pro) |
-
-## Plane strain damage
-
-See Section 6.2 in the book for a detailed description.
-
-| PlaneStrainDamage |  |
-|----|-----|
-| Source: | [pyfem/materials/PlaneStrainDamage.py](https://github.com/jjcremmers/PyFEM/blob/master/pyfem/materials/PlaneStrainDamage.py) |
-| **Mandatory parameters:** | |
-| E | Young's modulus |
-| nu |  Poisson's ratio |
-| kappa0 | Equivalent strain at which damage initiates. |
-| kappac | Equivalent strain at which damage is 1.0. |
-| **Optional parameters:**| |
-| None | |
-| **Examples:**| |
-ch06 | [ContDamExample.pro](https://github.com/jjcremmers/PyFEM/blob/master/examples/ch06/ContDamExample.pro) |
 
 
 \subsection{Plane stress linear elastic}
